@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Tajawal', 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f8f6f1;
+    color: #2d2a24;
+    text-align: center;
+    padding: 15px;
+}
+
+header {
+    background: linear-gradient(135deg, #1a3a2b, #2d6a4f);
+    color: white;
+    padding: 30px 20px;
+    border-radius: 25px;
+    margin-bottom: 20px;
+}
+
+.whatsapp-btn {
+    display: inline-block;
+    background: #25d366;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: 0.3s;
+    border: 2px solid #fff;
+}
+
+.whatsapp-btn:hover {
+    transform: scale(1.05);
+    background: #128C7E;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+nav button {
+    background: #2d2a24;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav button:hover {
+    background: #2d6a4f;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+section {
+    background: white;
+    padding: 30px;
+    border-radius: 25px;
+    margin: 20px auto;
+    max-width: 900px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+}
+
+.image-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.image-grid img {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.image-grid img:hover {
+    transform: scale(1.03);
+}
+
+.premium-lock {
+    background: #f0ebe3;
+    padding: 20px;
+    border-radius: 20px;
+    border: 2px dashed #c0392b;
+    margin: 15px 0;
+}
+
+.premium-lock h3 {
+    color: #c0392b;
+}
+
+.premium-unlock {
+    background: #e8f5e9;
+    padding: 20px;
+    border-radius: 20px;
+    border: 2px solid #27ae60;
+}
+
+.pay-btn {
+    background: #27ae60;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 40px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin: 10px;
+}
+
+.pay-btn:hover {
+    background: #2ecc71;
+    transform: scale(1.05);
+    box-shadow: 0 5px 20px rgba(39, 174, 96, 0.4);
+}
+
+.pay-btn:disabled {
+    background: #95a5a6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    background: #2d2a24;
+    color: white;
+    border-radius: 25px;
+}
+
+footer a {
+    color: #25d366;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
